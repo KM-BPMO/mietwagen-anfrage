@@ -291,16 +291,16 @@
 
         <div class="field">
           <label for="standort">Standort <span class="req">*</span></label>
-          <select id="standort" name="standort" required>
-            <option value="">— bitte auswählen —</option>
-            <option value="München Flughafen">München Flughafen</option>
-            <option value="München Innenstadt">München Innenstadt</option>
-            <option value="München Hauptbahnhof">München Hauptbahnhof</option>
-            <option value="Hamburg Hauptbahnhof">Hamburg Hauptbahnhof</option>
-            <option value="Hamburg Flughafen">Hamburg Flughafen</option>
-            <option value="Köln Hauptbahnhof">Köln Hauptbahnhof</option>
-            <option value="Köln-Bonn Flughafen">Köln-Bonn Flughafen</option>
-          </select>
+          <input type="text" id="standort" name="standort" list="standort-list" required placeholder="z.B. Köln Hauptbahnhof" autocomplete="off">
+          <datalist id="standort-list">
+            <option value="München Flughafen">
+            <option value="München Innenstadt">
+            <option value="München Hauptbahnhof">
+            <option value="Hamburg Hauptbahnhof">
+            <option value="Hamburg Flughafen">
+            <option value="Köln Hauptbahnhof">
+            <option value="Köln-Bonn Flughafen">
+          </datalist>
         </div>
 
         <div class="field-row">
@@ -316,14 +316,14 @@
 
         <div class="field">
           <label for="fahrzeugklasse">Fahrzeugklasse <span class="req">*</span></label>
-          <select id="fahrzeugklasse" name="fahrzeugklasse" required>
-            <option value="">— bitte auswählen —</option>
-            <option value="Kleinwagen">Kleinwagen</option>
-            <option value="Kompaktklasse">Kompaktklasse</option>
-            <option value="Limousine">Limousine</option>
-            <option value="SUV">SUV</option>
-            <option value="Transporter">Transporter</option>
-          </select>
+          <input type="text" id="fahrzeugklasse" name="fahrzeugklasse" list="fahrzeugklasse-list" required placeholder="z.B. SUV" autocomplete="off">
+          <datalist id="fahrzeugklasse-list">
+            <option value="Kleinwagen">
+            <option value="Kompaktklasse">
+            <option value="Limousine">
+            <option value="SUV">
+            <option value="Transporter">
+          </datalist>
         </div>
 
         <div class="field-row">
@@ -333,24 +333,24 @@
           </div>
           <div class="field">
             <label for="getriebe">Getriebe <span class="req">*</span></label>
-            <select id="getriebe" name="getriebe" required>
-              <option value="">— bitte auswählen —</option>
-              <option value="Automatik">Automatik</option>
-              <option value="Manuell">Manuell</option>
-            </select>
+            <input type="text" id="getriebe" name="getriebe" list="getriebe-list" required placeholder="z.B. Automatik" autocomplete="off">
+            <datalist id="getriebe-list">
+              <option value="Automatik">
+              <option value="Manuell">
+            </datalist>
           </div>
         </div>
 
         <div class="field-row">
           <div class="field">
             <label for="kraftstoffart">Kraftstoffart <span class="req">*</span></label>
-            <select id="kraftstoffart" name="kraftstoffart" required>
-              <option value="">— bitte auswählen —</option>
-              <option value="Benzin">Benzin</option>
-              <option value="Diesel">Diesel</option>
-              <option value="Hybrid">Hybrid</option>
-              <option value="Elektro">Elektro</option>
-            </select>
+            <input type="text" id="kraftstoffart" name="kraftstoffart" list="kraftstoffart-list" required placeholder="z.B. Benzin" autocomplete="off">
+            <datalist id="kraftstoffart-list">
+              <option value="Benzin">
+              <option value="Diesel">
+              <option value="Hybrid">
+              <option value="Elektro">
+            </datalist>
           </div>
           <div class="field">
             <label for="hersteller">Hersteller <span class="req">*</span></label>
